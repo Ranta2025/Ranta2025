@@ -1,42 +1,54 @@
 <div align="center">
+  <a href="https://rafael-tanda.vercel.app/es">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-es.webp">
+      <img src="assets/banner-light-es.webp" width="100%" alt="Rafael Tanda, desarrollador web y móvil. React, Go y Flutter.">
+    </picture>
+  </a>
 
-<img src="assets/banner-es.png" width="100%" alt="Rafael Tanda — ingeniero full-stack, desarrollo web y móvil"/>
+<a href="https://rafael-tanda.vercel.app/es"><img src="assets/link-portfolio-es.webp" height="42" alt="Portafolio"></a> <a href="https://rafael-tanda.vercel.app/cv/es"><img src="assets/link-cv-es.webp" height="42" alt="CV"></a> <a href="https://www.linkedin.com/in/rafael-tanda"><img src="assets/link-linkedin-es.webp" height="42" alt="LinkedIn"></a> <a href="https://www.instagram.com/r__tanda"><img src="assets/link-instagram-es.webp" height="42" alt="Instagram"></a> <a href="mailto:tandapretelrafael2005@gmail.com"><img src="assets/link-email-es.webp" height="42" alt="Correo"></a>
 
-🇬🇧 [English](README.md) · 🇪🇸 **Español**
-
-<a href="https://rafael-tanda.vercel.app"><img src="https://img.shields.io/badge/Portfolio-030605?style=for-the-badge&logo=astro&logoColor=3fe0a0&labelColor=030605&color=0a1a14" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/rafael-tanda"><img src="https://img.shields.io/badge/LinkedIn-030605?style=for-the-badge&logo=linkedin&logoColor=3fe0a0&labelColor=030605&color=0a1a14" alt="LinkedIn"/></a>
-<a href="https://www.instagram.com/r__tanda"><img src="https://img.shields.io/badge/Instagram-030605?style=for-the-badge&logo=instagram&logoColor=3fe0a0&labelColor=030605&color=0a1a14" alt="Instagram"/></a>
-<a href="mailto:tandapretelrafael2005@gmail.com"><img src="https://img.shields.io/badge/Email-030605?style=for-the-badge&logo=gmail&logoColor=3fe0a0&labelColor=030605&color=0a1a14" alt="Email"/></a>
+[English](README.md) · **Español**
 
 </div>
 
-Ingeniero full-stack en La Habana, Cuba. Entrego **productos web y móviles de punta a punta** para clientes reales: backends en Go y TypeScript, apps en React y apps móviles en Flutter. Trabajo con agentes de IA en el proceso, y cada cambio pasa pruebas y mi propia revisión.
+Desarrollo aplicaciones web con **React y Go**, y aplicaciones móviles con **Flutter**. He entregado software a clientes reales y me he ocupado de todo el proceso, desde los requisitos hasta el soporte.
 
-## 🌐 Desarrollo web
+La Habana, próximamente en La Palma, España · Ciudadano español, sin necesidad de visado en la UE · Disponible en remoto y presencial
 
-*Backend, APIs, tiempo real y PWAs.*
+## Proyectos seleccionados
 
-<table><tr><td width="50%"><a href="https://github.com/Ranta2025/chatapp"><img src="assets/project-chatapp.png" width="100%" alt="chatapp"/></a></td><td width="50%"><a href="https://github.com/Ranta2025/salon-saas"><img src="assets/project-salon-saas.png" width="100%" alt="salon-saas"/></a></td></tr></table>
-
-## 📱 Desarrollo móvil
-
-*Apps offline-first para Android e iOS.*
-
-<table><tr><td width="50%"><a href="https://github.com/Ranta2025/gestion-salon"><img src="assets/project-gestion-salon.png" width="100%" alt="gestion-salon"/></a></td><td width="50%"><a href="https://github.com/Ranta2025/mipyme-os"><img src="assets/project-mipyme-os.png" width="100%" alt="mipyme-os"/></a></td></tr></table>
-
-## 🧰 Stack
-
-**Web** &nbsp; <img src="https://img.shields.io/badge/Go-030605?style=flat-square&logo=go&logoColor=3fe0a0&labelColor=030605&color=0a1a14" alt="Go"/> <img src="https://img.shields.io/badge/TypeScript-030605?style=flat-square&logo=typescript&logoColor=3fe0a0&labelColor=030605&color=0a1a14" alt="TypeScript"/> <img src="https://img.shields.io/badge/React-030605?style=flat-square&logo=react&logoColor=3fe0a0&labelColor=030605&color=0a1a14" alt="React"/> <img src="https://img.shields.io/badge/Gin-030605?style=flat-square&logo=go&logoColor=3fe0a0&labelColor=030605&color=0a1a14" alt="Gin"/> <img src="https://img.shields.io/badge/PostgreSQL-030605?style=flat-square&logo=postgresql&logoColor=3fe0a0&labelColor=030605&color=0a1a14" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/Redis-030605?style=flat-square&logo=redis&logoColor=3fe0a0&labelColor=030605&color=0a1a14" alt="Redis"/> <img src="https://img.shields.io/badge/Docker-030605?style=flat-square&logo=docker&logoColor=3fe0a0&labelColor=030605&color=0a1a14" alt="Docker"/> <img src="https://img.shields.io/badge/Astro-030605?style=flat-square&logo=astro&logoColor=3fe0a0&labelColor=030605&color=0a1a14" alt="Astro"/> <img src="https://img.shields.io/badge/Nginx-030605?style=flat-square&logo=nginx&logoColor=3fe0a0&labelColor=030605&color=0a1a14" alt="Nginx"/>
-
-**Móvil** &nbsp; <img src="https://img.shields.io/badge/Flutter-030605?style=flat-square&logo=flutter&logoColor=3fe0a0&labelColor=030605&color=0a1a14" alt="Flutter"/> <img src="https://img.shields.io/badge/Dart-030605?style=flat-square&logo=dart&logoColor=3fe0a0&labelColor=030605&color=0a1a14" alt="Dart"/> <img src="https://img.shields.io/badge/SQLite-030605?style=flat-square&logo=sqlite&logoColor=3fe0a0&labelColor=030605&color=0a1a14" alt="SQLite"/> <img src="https://img.shields.io/badge/PWA-030605?style=flat-square&logo=pwa&logoColor=3fe0a0&labelColor=030605&color=0a1a14" alt="PWA"/> <img src="https://img.shields.io/badge/Android-030605?style=flat-square&logo=android&logoColor=3fe0a0&labelColor=030605&color=0a1a14" alt="Android"/> <img src="https://img.shields.io/badge/iOS-030605?style=flat-square&logo=apple&logoColor=3fe0a0&labelColor=030605&color=0a1a14" alt="iOS"/>
-
-**Herramientas y más** &nbsp; <img src="https://img.shields.io/badge/Python-030605?style=flat-square&logo=python&logoColor=3fe0a0&labelColor=030605&color=0a1a14" alt="Python"/> <img src="https://img.shields.io/badge/Java-030605?style=flat-square&logo=openjdk&logoColor=3fe0a0&labelColor=030605&color=0a1a14" alt="Java"/> <img src="https://img.shields.io/badge/Godot-030605?style=flat-square&logo=godotengine&logoColor=3fe0a0&labelColor=030605&color=0a1a14" alt="Godot"/> <img src="https://img.shields.io/badge/GitHub_Actions-030605?style=flat-square&logo=githubactions&logoColor=3fe0a0&labelColor=030605&color=0a1a14" alt="GitHub_Actions"/> <img src="https://img.shields.io/badge/Playwright-030605?style=flat-square&logo=playwright&logoColor=3fe0a0&labelColor=030605&color=0a1a14" alt="Playwright"/> <img src="https://img.shields.io/badge/Claude_Code-030605?style=flat-square&logo=anthropic&logoColor=3fe0a0&labelColor=030605&color=0a1a14" alt="Claude_Code"/>
-
----
+Selecciona un proyecto para ver sus pantallas y las decisiones que hay detrás.
 
 <div align="center">
 
-Los casos de estudio y mi CV (EN/ES) están en mi **[portfolio](https://rafael-tanda.vercel.app)**. Idiomas: español (nativo), inglés (B1).
+<a href="https://rafael-tanda.vercel.app/es/work/chatapp"><img src="assets/project-chatapp-es.webp" width="400" alt="ChatApp: mensajería en tiempo real que funciona sin conexión"></a> <a href="https://rafael-tanda.vercel.app/es/work/el-impostor"><img src="assets/project-el-impostor-es.webp" width="400" alt="El Impostor: juego de palabras, en un solo móvil o en salas online"></a> <a href="https://rafael-tanda.vercel.app/es/work/salon-saas"><img src="assets/project-salon-saas-es.webp" width="400" alt="Salón SaaS: citas y ventas para varios salones, con los datos de cada uno aislados"></a> <a href="https://rafael-tanda.vercel.app/es/work/salon-manager"><img src="assets/project-salon-manager-es.webp" width="400" alt="Gestión de Salón: app sin conexión entregada a un salón de belleza real"></a>
 
 </div>
+
+Código fuente: [ChatApp](https://github.com/Ranta2025/chatapp) · [El Impostor](https://github.com/Ranta2025/el-impostor) · [Salón SaaS](https://github.com/Ranta2025/salon-saas) · [Gestión de Salón](https://github.com/Ranta2025/gestion-salon)
+
+## Bibliotecas y herramientas
+
+- **[relevo](https://github.com/Ranta2025/relevo)**: Entrega fiable de eventos para Go sobre PostgreSQL: cada evento se guarda en la misma transacción que los datos y se reintenta hasta entregarlo.
+- **[cauce](https://github.com/Ranta2025/cauce)**: Núcleo de sincronización en Go para trabajar sin conexión: concilia los cambios hechos en varios dispositivos desconectados.
+- **[agent-bridge](https://github.com/Ranta2025/agent-bridge)**: Pasa tareas de Claude Code a otros agentes de programación y sigue cada una hasta que termina.
+- **[mipyme-os](https://github.com/Ranta2025/mipyme-os)**: Aplicación de gestión para una pequeña empresa cubana, con NestJS, React y PostgreSQL. En desarrollo.
+
+## Tecnologías
+
+**Web y backend**
+
+<img src="assets/stack-go.webp" height="34" alt="Go"> <img src="assets/stack-typescript.webp" height="34" alt="TypeScript"> <img src="assets/stack-react.webp" height="34" alt="React"> <img src="assets/stack-postgresql.webp" height="34" alt="PostgreSQL"> <img src="assets/stack-redis.webp" height="34" alt="Redis"> <img src="assets/stack-pwa.webp" height="34" alt="PWA"> <img src="assets/stack-astro.webp" height="34" alt="Astro">
+
+**Móvil**
+
+<img src="assets/stack-flutter.webp" height="34" alt="Flutter"> <img src="assets/stack-dart.webp" height="34" alt="Dart"> <img src="assets/stack-sqlite.webp" height="34" alt="SQLite">
+
+**Herramientas y otros lenguajes**
+
+<img src="assets/stack-docker.webp" height="34" alt="Docker"> <img src="assets/stack-nginx.webp" height="34" alt="Nginx"> <img src="assets/stack-github-actions.webp" height="34" alt="GitHub Actions"> <img src="assets/stack-claude-code.webp" height="34" alt="Claude Code"> <img src="assets/stack-python.webp" height="34" alt="Python"> <img src="assets/stack-java.webp" height="34" alt="Java"> <img src="assets/stack-godot.webp" height="34" alt="Godot">
+
+---
+
+Estudio Ingeniería en Ciencias Informáticas en la UCI, en La Habana. El español es mi lengua materna y tengo un nivel B1 de inglés.<br>**[Escríbeme](mailto:tandapretelrafael2005@gmail.com)** si crees que puedo encajar en tu equipo.
